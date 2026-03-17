@@ -1,0 +1,169 @@
+.chatbox {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+}
+
+.chatbox-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.chatbox-header h2 {
+  font-size: 18px;
+  color: #1f2937;
+}
+
+.chatbox-icons {
+  display: flex;
+  gap: 16px;
+  font-size: 20px;
+  color: #6b7280;
+}
+
+.chatbox-messages {
+  flex: 1;
+  padding: 16px 24px;
+  background: #f9fafb;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.chat-outgoing,
+.chat-incoming {
+  display: flex;
+  flex-direction: column;
+  max-width: 60%;
+}
+
+.chat-outgoing {
+  align-self: flex-end;
+  text-align: right;
+}
+
+.chat-incoming {
+  align-self: flex-start;
+}
+
+.msg {
+  padding: 10px 14px;
+  border-radius: 8px;
+  word-wrap: break-word;
+}
+
+.msg.blue {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.msg.white {
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.time {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 4px;
+}
+
+.chatbox-input {
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  background: #fff;
+  gap: 12px;
+}
+
+.chatbox-input input {
+  flex: 1;
+  padding: 10px 16px;
+  background: #f3f4f6;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+}
+
+.send-icon {
+  color: #3b82f6;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.emoji-icon {
+  font-size: 22px;
+  color: #6b7280;
+}
+
+.callbox-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; 
+}
+
+.callbox-container {
+  background-color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+  position: relative;
+}
+
+/* Large circular avatar */
+.callbox-avatar-large {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+/* Friend's name */
+.callbox-name-large {
+  font-size: 24px;
+  margin: 0;
+  font-weight: bold;
+}
+
+/* Calling status */
+.callbox-status {
+  font-size: 18px;
+  color: #666;
+  margin: 10px 0;
+}
+
+/* Duration */
+.callbox-duration-large {
+  font-size: 16px;
+  color: #999;
+  margin-bottom: 30px;
+}
+
+/* End Call Icon */
+.callbox-end-icon {
+  font-size: 48px;
+  color: red;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.callbox-end-icon:hover {
+  transform: scale(1.1);
+}
